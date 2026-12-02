@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find and Tailor Jobs"
+  short_description: "核验新岗位、跟踪招聘变化，并依据真实经历按 JD 定制简历"
+  default_prompt: "Use $find-and-tailor-jobs to find verified roles that match my preferences and tailor a truthful resume to a JD I provide."
